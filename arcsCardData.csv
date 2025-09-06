@@ -1,0 +1,277 @@
+Title,NA-US,NA-ES,Type,Base,Keys,Resource,FAQ,Index
+Loyal Engineer,"If you Provoke Outrage, keep this card.
+
+You may spend any resources as Material. You ignore Outrage when spending Material for its Prelude action.","Si provocas Indignación, quédate con esta carta.
+
+Puedes gastar cualquier recurso como Material. Ignoras la Indignación al gastar Material para su acción de Preludio.",Guild,Yes,3,Material,N/A,0
+Mining Interest,"Manufacture (Build): Gain 1 Material.
+
+Prelude: You may discard this to gain Material up to your number of empty resource slots. If the Material supply empties, steal the Material instead.","Fabricación (Construir): Obtienes 1 Material.
+
+Preludio: Puedes descartar esta habilidad para obtener Material hasta el número de casillas de recursos vacías. Si se agota el suministro de Material, róbalo.",Guild,Yes,2,Material,N/A,1
+Material Cartel,"You keep the Material supply on here. (You add it to Tycoon but can't spend it.)
+
+After scoring, Rivals discard all Material. Prelude: You may discard this to steal 1 Material.","Mantienes el suministro de material aquí. (Lo añades a Magnate, pero no puedes gastarlo).
+
+Tras puntuar, los rivales descartan todo el material. Preludio: Puedes descartar esto para robar 1 material.",Guild,Yes,2,Material,"Q: How does the supply on this card interact with other cards and abilities?
+A: The resources count towards ambitions and Keeper's Solidarity, but they cannot be discarded for Relic Fence or be stolen.
+Q: Do rivals discard even if Tycoon wasn't scored?
+A: Yes.
+Q: Can I discard this even if there is nothing to steal?
+A: Yes. Any card that says you can discard it to do something else can simply be discarded.",2
+Admin Union,"Prelude: You may place this card next to a face-up played Administration card. When the round ends, draw that card into your hand and discard this card.","Preludio: Puedes colocar esta carta junto a una carta de Administración jugada boca arriba. Al terminar la ronda, roba esa carta a tu mano y descarta esta carta.",Guild,Yes,2,Material,"Q: When do you collect the action card?
+A: At the end of the round, after all players have finished their turns.     Q: Can this be stolen once it has been played but not resolved?
+A: Only cards in the holder's play area can be stolen, so once played this card cannot be stolen.",3
+Construction Union,"Prelude: You may place this card next to a face-up played Construction card. When the round ends, draw that card into your hand and discard this card.","Preludio: Puedes colocar esta carta junto a una carta de Construcción jugada boca arriba. Al terminar la ronda, roba esa carta a tu mano y descarta esta carta.",Guild,Yes,2,Material,"Q: When do you collect the action card?
+A: At the end of the round, after all players have finished their turns. Q: Can this be stolen once it has been played but not resolved?
+A: Only cards in the holder's play area can be stolen, so once played this card cannot be stolen.",4
+Fuel Cartel,"You keep the Fuel supply on here. (You add it to Tycoon but can't spend it.)
+
+After scoring, Rivals discard all Fuel.
+
+Prelude: You may discard this to steal 1 Fuel.","Mantienes el suministro de combustible aquí. (Lo añades a Magnate, pero no puedes gastarlo).
+
+Tras puntuar, los rivales descartan todo el combustible.
+
+Preludio: Puedes descartar esto para robar 1 combustible.",Guild,Yes,2,Fuel,"Q: How does the supply on this card interact with other cards and abilities?
+A: The resources count towards ambitions and Keeper's Solidarity, but they cannot be discarded for Relic Fence or be stolen.              Q: Do rivals discard even if Tycoon wasn't scored?
+A: Yes.                                                                                                 Q: Can I discard this even if there is nothing to steal?
+A: Yes. Any card that says you can discard it to do something else can simply be discarded.",5
+Loyal Pilots,"If you Provoke Outrage, keep this card.
+
+You may spend any resources as Fuel. You ignore Outrage when spending Fuel for its Prelude action.","Si provocas Indignación, quédate con esta carta.
+
+Puedes gastar cualquier recurso como Combustible. Ignoras Indignación al gastar Combustible para su acción de Preludio.",Guild,Yes,3,Fuel,N/A,6
+Gatekeepers,"When you battle in a gate, you may collect 2 more dice.
+
+Prelude: You may discard this to place 1 ship in each gate (unless out of play).","Al luchar en una puerta, puedes recolectar 2 dados más.
+
+Preludio: Puedes descartar esto para colocar una nave en cada puerta (a menos que esté fuera de juego).",Guild,Yes,2,Fuel,N/A,7
+Shipping Interest,"Synthesize (Build): Gain 1 Fuel.
+
+Prelude: You may discard this to gain Fuel up to your number of empty resource slots. If the Fuel supply empties, steal the Fuel instead.","Sintetizar (Construir): Obtienes 1 Combustible.
+
+Preludio: Puedes descartar esto para obtener Combustible hasta el número de ranuras de recursos vacías. Si se agota el suministro de Combustible, róbalo.",Guild,Yes,2,Fuel,N/A,8
+Spacing Union,"Prelude: You may place this card next to a face-up played Mobilization card. When the round ends, draw that card into your hand and discard this card.","Preludio: Puedes colocar esta carta junto a una carta de Movilización jugada boca arriba. Al terminar la ronda, roba esa carta a tu mano y descarta esta.",Guild,Yes,2,Fuel,"Q: When do you collect the action card?
+A: At the end of the round, after all players have finished their turns.
+Q: Can this be stolen once it has been played but not resolved?
+A: Only cards in the holder's play area can be stolen, so once played this card cannot be stolen.",9
+Arms Union,"Prelude: You may place this card next to a face-up played Aggression card. When the round ends, draw that card into your hand and discard this card.","Preludio: Puedes colocar esta carta junto a una carta de Agresión jugada boca arriba. Al terminar la ronda, roba esa carta a tu mano y descarta esta.",Guild,Yes,2,Weapon,"Q: When do you collect the action card?
+A: At the end of the round, after all players have finished their turns.
+Q: Can this be stolen once it has been played but not resolved?
+A: Only cards in the holder's play area can be stolen, so once played this card cannot be stolen.",10
+Prision Wardens,"Pressgang (Build): Return any number of your Captives to gain any 1 resource for each.
+
+Execute (Influence): Move any number of your Captives to your Trophies.
+
+Prelude: You may discard this to place 3 ships in a system you control.","Pressgang (Construir): Regresa cualquier número de tus Cautivos para obtener 1 recurso por cada uno.
+
+Ejecutar (Influencia): Mueve cualquier número de tus Cautivos a tus Trofeos.
+
+Preludio: Puedes descartar esta opción para colocar 3 naves en un sistema que controles.",Guild,Yes,2,Weapon,N/A,11
+Skirmishers,"After you roll in battle, you may reroll a number of skirmish dice up to your total Weapon icons from resources and cards.
+
+Prelude: You may discard this to place 3 ships in a system you control.","Tras lanzar una tirada en batalla, puedes repetir la tirada de dados de escaramuza hasta el total de iconos de armas de tus recursos y cartas.
+
+Preludio: Puedes descartar esto para colocar 3 naves en un sistema que controles.",Guild,Yes,2,Weapon,"Q: Can I reroll this multiple times?
+A: No, only once.",12
+Court Enforcers,"Abduct (Battle): Capture all Rival agents from a card in the Court that has fewer Rival agents than your total Weapon icons from resources and cards.
+
+Prelude: You may discard this to place 3 ships in a system you control.","Secuestro (Batalla): Captura todos los agentes rivales de una carta de la Corte que tenga menos agentes rivales que el total de iconos de armas de tus recursos y cartas.
+
+Preludio: Puedes descartar esta carta para colocar 3 naves en un sistema que controles.",Guild,Yes,2,Weapon,N/A,13
+Loyal Marines,"If you Provoke Outrage, keep this card.
+
+You may spend any resources as Weapons. You ignore Outrage when spending Weapons for their Prelude action.
+
+Prelude: You may discard this to place 3 ships in a system you control.","Si provocas Indignación, quédate con esta carta.
+
+Puedes gastar cualquier recurso como Armas. Ignoras la Indignación al gastar Armas para su acción de Preludio.
+
+Preludio: Puedes descartar esta carta para colocar 3 naves en un sistema que controles.",Guild,Yes,3,Weapon,N/A,14
+Lattice Spies,"Prelude: Before any other actions, you may discard this to seize the initiative.
+
+You can't seize the initiative if you have it or if it's already seized this round!","Preludio: Antes de cualquier otra acción, puedes descartar esto para tomar la iniciativa.
+
+¡No puedes tomar la iniciativa si la tienes o si ya la has tomado en esta ronda!",Guild,Yes,2,Psionic,"Q: Can I discard this even if I cannot seize?
+A: Yes. Any card that says you can discard it to do something else can simply be discarded.",15
+Farseers,"When you declare an ambition, look at a Rival’s hand. You may swap 1 card with them.
+
+Prelude: You may discard this and any number of cards from your hand. Draw the same number of cards (including Farseers) from the bottom of the action discard pile.","Al declarar una ambición, mira la mano de un rival. Puedes intercambiar una carta con él.
+
+Preludio: Puedes descartar esta carta y cualquier número de cartas de tu mano. Roba la misma cantidad de cartas (incluyendo Videntes) del final de la pila de descarte de acciones.",Guild,Yes,2,Psionic,"Q: Can you give me an example of this Prelude action if I discarded 2 cards plus Farseers?
+A: You would draw 3 cards from the bottom of the action card discard pile.
+Q: Can I discard zero cards beyond this one?
+A: Yes! In this case, just draw 1 card.
+Q: What happens if the discard pile is very small when I use this?
+A: Shuffle all of the cards you are discarding before placing them on the discard pile. This is one of the few situations where discard order matters in the game. ",16
+Secret Order,"When you declare Keeper or Empath, do not place the zero marker.","Cuando declares Guardián o Empático, no coloques el marcador cero.",Guild,Yes,2,Psionic,N/A,17
+Loyal Empaths,"If you Provoke Outrage, keep this card.
+
+You may spend any resources as Psionic. You ignore Outrage when spending Psionic for its Prelude action.","Si provocas Indignación, quédate con esta carta.
+
+Puedes usar cualquier recurso como Psiónico. Ignoras Indignación al usar Psiónico para su acción de Preludio.",Guild,Yes,3,Psionic,N/A,18
+Silver-Tongues,Prelude: You may discard this to steal a Guild card or resource.,Preludio: Puedes descartar esto para robar una carta o un recurso del Gremio.,Guild,Yes,2,Psionic,"Q: Can I discard this even if I cannot steal anything?
+A: Yes. Any card that says you can discard it to do something else can simply be discarded.",19
+Loyal Keepers,"If you Provoke Outrage, keep this card.
+
+You may spend any resources as Relics. You ignore Outrage when spending Relics for their Prelude action.","Si provocas Indignación, quédate con esta carta.
+
+Puedes usar cualquier recurso como Reliquias. Ignoras la Indignación al usar Reliquias para su acción de Preludio.",Guild,Yes,3,Relic,N/A,20
+Sworn Guardians,"Rivals cannot steal your resources and other Guild cards. (In battle they can steal this first and then spend key.)
+
+If this card is stolen, bury it. (Place it on the bottom of the Court deck.)","Los rivales no pueden robar tus recursos ni otras cartas del Gremio. (En batalla, pueden robar esto primero y luego gastar la clave).
+
+Si te roban esta carta, entiérrala. (Colócala en la parte inferior del mazo de la Corte).",Guild,Yes,1,Relic,N/A,21
+Elder Broker,"Trade (Tax): Choose a Rival city you control. Swap 1 resource with that Rival—take a resource of that city type from them, and give them a resource they don't have.
+
+Prelude: You may discard this to gain 1 Material, 1 Fuel, and 1 Weapon.","Comercio (Impuesto): Elige una ciudad rival que controles. Intercambia 1 recurso con ese rival: quítale un recurso de ese tipo de ciudad y dale uno que no tenga.
+
+Preludio: Puedes descartar esto para obtener 1 material, 1 combustible y 1 arma.",Guild,Yes,2,Relic,"Q: Is Trade blocked by Sworn Guardians?
+A: The Trade action is not stealing and is not blocked by Sworn Guardians.",22
+Relic Fence,"Prelude: Once per turn, you may discard 1 resource to gain 1 Relic.","Preludio: Una vez por turno, puedes descartar 1 recurso para obtener 1 reliquia.",Guild,Yes,2,Relic,N/A,23
+Galactic Bards,"When you Surpass or Pivot, before taking any actions, you may declare the ambition on your played card if an ambition has not been declared yet this round. Do not place the zero marker.","Al Superar o Pivotar, antes de realizar cualquier acción, puedes declarar la ambición de tu carta jugada si aún no se ha declarado ninguna en esta ronda. No coloques el marcador cero.",Vox,Yes,1,Relic,"Q: In what order do you choose to seize the initiative and declare an ambition?
+A: Either order.
+Q: How does this interact with '7' action cards and Faithful Cards?
+A: For '7' action cards, you may declare any ambition. For Faithful cards, you may declare an ambition based on the current Faith, such as Pluralistic Faith.",24
+Mass Uprising,When Secured: Choose a cluster on the map. You place 1 ship in each system of that cluster. Discard this card.,Al asegurar: elige un grupo en el mapa. Coloca una nave en cada sistema de ese grupo. Descarta esta carta.,Vox,Yes,0,N/A,"Q: If I Ransack the Court to secure this during a battle, do ships I place in the battle system count as attacking ships?
+A: No.",25
+Populist Demands,When Secured: You may declare any ambition. (An ambition marker must be Available.) Discard this card. Don't place the zero marker.,Cuando esté asegurada: puedes declarar cualquier ambición. (Debe haber un marcador de ambición disponible). Descarta esta carta. No coloque el marcador cero.,Vox,Yes,0,N/A,N/A,26
+Outrage Spreads,When Secured: You may choose an Outrage type. Each player (even you) must Provoke Outrage of that type. Discard this card.,Al Asegurarse: Puedes elegir un tipo de Indignación. Cada jugador (incluso tú) debe Provocar Indignación de ese tipo. Descarta esta carta.,Vox,Yes,0,N/A,N/A,27
+Song of Freedom,"When Secured: You may return any one city you control to its player board. If you do, you may seize the initiative. Shuffle this card into the Court deck.
+
+You can't seize the initiative if you have it or if it's already seized this round!","Al Asegurarse: Puedes devolver cualquier ciudad que controles a su tablero de jugador. Si lo haces, puedes tomar la iniciativa. Baraja esta carta en el mazo de la Corte.
+
+¡No puedes tomar la iniciativa si la tienes o si ya está tomada en esta ronda!",Vox,Yes,0,N/A,"Q: Can you secure this card if you are leading or if initiative has already been seized?
+A: Yes. In this case, you may return a city you control, but you don't seize the initiative.",28
+Guild Struggle,When Secured: You may steal 1 Guild card from a Rival. Shuffle all Guild cards from the Court discard pile into the Court deck. Discard Guild Struggle.,Al asegurar: Puedes robar una carta de Gremio a un Rival. Baraja todas las cartas de Gremio de la pila de descartes de la Corte al mazo de la Corte. Descarta la Lucha de Gremio.,Lore,Yes,0,N/A,N/A,29
+Call to Action,When Secured: Draw 1 action card from the bottom of the action discard pile. Discard Call to Action.,Al asegurar: Roba 1 carta de acción del fondo de la pila de descarte de acciones. Descarta la Llamada a la Acción.,Lore,Yes,0,N/A,N/A,30
+Tool-Priests,"Summon (Build): Once per turn, build 1 ship at any city you control.
+
+Yes, even Rival cities you control!","Invocar (Construir): Una vez por turno, construye una nave en cualquier ciudad que controles.
+
+¡Sí, incluso en ciudades rivales que controles!",Lore,Yes,0,N/A,N/A,31
+Galactic Bards,"Fire Rifles (Battle): Like in a battle, choose a system and collect skirmish dice for fresh Loyal ships there, choose a defender in an adjacent system, roll the collected dice, and deal 1 hit to the defender per hit rolled.
+
+(Hit ships before buildings.)","Disparos de fusil (Batalla): Como en una batalla, elige un sistema y recolecta dados de escaramuza para conseguir barcos leales nuevos. Elige un defensor en un sistema adyacente, tira los dados y asesta un golpe al defensor por cada golpe obtenido.
+
+(Golpea a los barcos antes que a los edificios).",Lore,Yes,0,N/A,"Q: Is Fire Rifles modified by abilities that modify Battle?
+A: Abilities that modify Battle do not apply to Fire Rifles. For example, you cannot use Skirmishers to reroll the dice, and you cannot use Gatekeepers to collect more dice.",32
+Sprinter Drives,"When you move fresh Loyal ships, you may move any of them one more time. (Damaged ships can move with them once, but won't move one more time. Resolve this after all Catapult moves.)","Al mover naves Leales nuevas, puedes mover cualquiera de ellas una vez más. (Las naves dañadas pueden moverse con ellas una vez, pero no se moverán una vez más. Resuelve esto después de todos los movimientos de Catapulta).",Lore,Yes,0,N/A,"Q: Can Sprinter Drives activate more uses of Sprinter Drives?
+A: No, it is not recursive. The more verbose but correct text is: When you move fresh Loyal ships but not with Sprinter Drives, you may move any of them one more time.
+Q: Can the bonus move be a Catapult move?
+A: You can Catapult move with the bonus move.
+Q: If I catapult move and drop off ships in gates along my path, can each ship move again?
+A: Each fresh Loyal ship that moved can move one more time, independently and to a different destination.",33
+Mirror Plating,"When you defend in battle, add 1 intercept to the attacker’s roll if they rolled any number of assault dice.","Cuando te defiendes en batalla, suma 1 intercepción a la tirada del atacante si lanzó cualquier cantidad de dados de asalto.",Lore,Yes,0,N/A,N/A,34
+Hidden Harbors,"You always build ships fresh.
+
+When defending in battle, the attacker cannot collect raid dice if you have a fresh defending starport.","Siempre construyes naves nuevas.
+
+Al defender en batalla, el atacante no puede recolectar dados de incursión si tienes un puerto espacial defensor nuevo.",Lore,Yes,0,N/A,N/A,35
+Signal Breaker,"When attacking in battle, if all attacking ships are fresh at the start of the battle, you ignore 1 intercept you roll.","Al atacar en batalla, si todos los barcos atacantes están frescos al comienzo de la batalla, ignoras 1 intercepción que realices.",Lore,Yes,0,N/A,"Q: Can you limit which ships are battling?
+A: Attacker's Loyal ships in the battle system are all “attacking ships”. Therefore, all Loyal ships in the battle system must be fresh at the start of battle to use Signal Breaker.
+Q: Does Signal Break block the Intercept generated by Mirror Plating?
+A: Signal Breaker lets you “ignore one intercept you roll”. However, this cannot ignore the intercept added by Mirror Plating, because it is not rolled.
+Q: Does Signal Break take effect before Railgun Arrays?
+A: Signal Breaker checks if all the attacking ships are fresh at the beginning of the battle, before Railgun Arrays deals one hit.",36
+Repair Drones,"After you battle as the attacker, repair 1 Loyal attacking ship.","Después de luchar como atacante, repara 1 nave atacante leal.",Lore,Yes,0,N/A,N/A,37
+Gate Ports,"You may build starports on gates, max 1 per gate.
+
+When Rival ships take a move into a gate you control with a fresh Loyal starport, capture 1 agent of that Rival.","Puedes construir puertos espaciales en las puertas, máximo 1 por puerta.
+
+Cuando naves rivales se adentren en una puerta que controlas con un puerto espacial leal nuevo, captura a un agente de ese rival.",Lore,Yes,0,N/A,"Q: What happens if this is transferred with Knowledge Set Free or scrapped from the Caretaker Act III Objective?
+A: Your starports in gates can still build ships and enable Catapult moves, but you can no longer take Captives with them.
+Q: If this card has changed hands, can multiple players have a starport in the same gate?
+A: No, it is a maximum of one total.",38
+Cloud Cities,"You may build cities on planets outside their building slots, max 1 per planet.
+
+This costs 1 resource of the planet type.","Puedes construir ciudades en planetas fuera de sus ranuras de construcción, máximo 1 por planeta.
+
+Esto cuesta 1 recurso del tipo planeta.",Lore,Yes,0,N/A,"Q: Can I spend a resource to build a city while outraged in that resource?
+A: Yes, Outrage does not stop you from spending the resource at all. It only stops you from spending it for its standard Prelude action.
+Q: Do I need to have the resource to build the city?
+A: Building a Cloud City requires spending a resource of the planet type.
+Q: If this card has changed hands, can multiple players have an extra city on the same planet?
+A: No, it is a maximum of one total.",39
+Living Structures,"Nurture (Build): Tax a Loyal city.
+
+Prune (Repair): Replace a Loyal starport with a Loyal city or vice versa.","Nutrir (Construir): Imponer impuestos a una ciudad leal.
+
+Podar (Reparar): Reemplazar un puerto espacial leal por una ciudad leal, o viceversa.",Lore,Yes,0,N/A,N/A,40
+Gate Stations,"You may build cities on gates, max 1 per gate.
+
+A gate city's type matches all cities in its cluster. (Players may tax it for 1 resource of any of those cities. If it is destroyed, Provoke Outrage of all those city types.)","Puedes construir ciudades sobre puertas, máximo 1 por puerta.
+
+El tipo de ciudad con puerta coincide con el de todas las ciudades de su grupo. (Los jugadores pueden cobrarle un impuesto por un recurso de cualquiera de esas ciudades. Si es destruida, provoca la indignación de todos esos tipos de ciudad).",Lore,Yes,0,N/A,"Q: What happens if the cluster has no cities?
+A: If a Gate Station is in a cluster with no other city, it has no type. Destroying it provokes no Outrage. Taxing it yields no resource, but it can still be taxed.
+Q: What happens if this is transferred with Knowledge Set Free or scrapped from the Caretaker Act III Objective?
+A: If transferred, your cities in gates still operate in the same way. If scrapped, your cities in gates no longer have a type, so they no longer produce resources when taxed and no longer Provoke Outrage when destroyed.
+Q: If this card has changed hands, can multiple players have a city in the same gate?
+A: No, it is a maximum of one total.",41
+Railgun Arrays,"When defending in battle, before the attacker collects dice, they must take 1 hit if any Loyal defending ships are fresh.","Al defenderse en batalla, antes de que el atacante recolecte los dados, debe recibir 1 golpe si alguna nave defensora leal está fresca.",Lore,Yes,0,N/A,N/A,42
+Ancient Holdings,"This card has one resource slot with a raid cost of 4 keys.
+
+(You can hold one resource here. It adds to your ambitions. You can spend it.)","Esta carta tiene una ranura de recurso con un coste de incursión de 4 llaves.
+
+(Puedes guardar un recurso aquí. Aumenta tus ambiciones. Puedes gastarlo).",Lore,Yes,0,N/A,"Q: Can Ancient Holdings hold Golems?
+A: Yes, Ancient Holdings provides a resource slot that holds one Golem.",43
+Seeker Torpedoes,"When attacking in battle, after rolling dice, you may reroll up to 1 assault die for each fresh Loyal attacking ship.","Al atacar en batalla, después de tirar los dados, puedes volver a tirar hasta 1 dado de asalto por cada nueva nave leal atacante.",Lore,Yes,0,N/A,"Q: Can I reroll this multiple times?
+A: No, only once.",44
+Elder Broker,"Beloved. After defending in battle, you may influence if the attacker took any Trophies. Rivals cannot Ransack the Court when they battle you.
+
+Just. When you're scoring Tyrant, gain no Power for second place, and gain Power for second place if you get first place. (Don't get bonus city Power.)","Querido. Tras defenderte en batalla, puedes influir en si el atacante se llevó algún trofeo. Los rivales no pueden Saquear la Corte cuando te combaten.
+
+Justo. Cuando puntúes Tirano, no obtienes Poder por el segundo puesto, y obtén Poder por el segundo puesto si obtienes el primero. (No obtienes Poder de ciudad adicional).",Leader,Yes,0,N/A,N/A,45
+Mystic,"Attuned. When you Copy or Pivot in order to tax, you gain 1 Psionic along with the taxed resource.
+
+Cryptic. In setup, place agents on your Material and Fuel Outrage slots on your player board.","En sintonía. Al copiar o pivotar para gravar, obtienes 1 psiónico junto con el recurso gravado.
+
+Críptico. En la configuración, coloca agentes en las ranuras de escasez de materiales y combustible de tu tablero de jugador.",Leader,Yes,0,N/A,"Q: If a resource stack is empty, can I still tax it to then gain a Psionic from Attuned?
+A: You can tax a city even if its resource stack is empty. You do not gain the first resource into your area.",46
+Fuel-Drinker,"Insatiable. When you Copy or Pivot in order to tax, you gain 1 Fuel along with the taxed resource.
+
+Lavish. After scoring, you must discard all of your Fuel if the Tycoon ambition was scored.","Insaciable. Al copiar o pivotar para gravar, obtienes 1 Combustible junto con el recurso gravado.
+
+Pródigo. Tras puntuar, debes descartar todo tu Combustible si has puntuado la ambición de Magnate.",Leader,Yes,0,N/A,"Q: If a resource stack is empty, can I still tax it to then gain a Fuel from Insatiable?
+A: You can tax a city even if its resource stack is empty. You do not gain the first resource into your area.",47
+Upstart,"Ambitious. When you declare an ambition, you may gain any resource. (You must declare the ambition before taking any actions, including Prelude actions from resources.)
+
+Callow. You can only tax Loyal cities if you control them. (You cannot tax cities that you do not control.)","Ambicioso. Al declarar una ambición, puedes obtener cualquier recurso. (Debes declarar la ambición antes de realizar cualquier acción, incluidas las acciones de Preludio con recursos).
+
+Inexperto. Solo puedes cobrar impuestos a las ciudades leales si las controlas. (No puedes imponer impuestos a las ciudades que no controlas.)",Leader,Yes,0,N/A,"Q: If you are the Upstart, have Empath's Bond, and Empath is declared, can you tax a loyal city that you do not control?
+A: The ""any"" in Empath's Bond should be interpreted as ""non-Loyal,"" and Callow should be rephrased to “You cannot tax cities that you do not control.” As a result, Empath's Bond when active only gives the Upstart the ability to use Rival starports to build and Catapult move.",48
+Rebel,"Committed. In battle, you collect 2 extra dice.
+
+Disorganized. You cannot move more than 2 ships at a time.","Comprometido. En batalla, obtienes 2 dados adicionales.
+
+Desorganizado. No puedes mover más de 2 naves a la vez.",Leader,Yes,0,N/A,"Q: Can I choose not to use the two extra dice from Committed?
+A: No, collecting these two dice is mandatory.
+Q: How does Disorganized interact with Predictive Sensors?
+A: Predictive Sensors is subject to this restriction. When the Rebel uses Predictive Sensors, they can move in up to 2 ships from each adjacent system. This is because a move is defined as “number of Loyal ships from one system to an adjacent system.”
+Q: How does Disorganized interact with Force Beams?
+A: Force Beams ignores this restriction.",49
+Warrior,"Tactical. When you Copy or Pivot to battle, you may move before or after you battle. (You may do this even if you spent a Weapon to let you battle.)
+
+Violent. When you're scoring Empath, gain no Power for second place, and gain Power for second place if you get first place. (Don't get bonus city Power.)","Táctico. Al copiar o pivotar para combatir, puedes moverte antes o después de la batalla. (Puedes hacerlo incluso si usaste un arma para poder combatir).
+
+Violento. Al puntuar Empático, no obtienes Poder por el segundo puesto, y obtienes Poder por el segundo puesto si obtienes el primer puesto. (No obtienes Poder de ciudad adicional).",Leader,Yes,0,N/A,"Q: Do I have to move and battle with the same ships with Tactical?
+A: You can move and battle with different ships.
+Q: Can the Tactical move be a Catapult move?
+A: Yes.
+Q: Can I do the Tactical move if I end up moving to a space with no ships to battle?
+A: You must perform a legal Battle action after moving (must have a legal target to attack). Otherwise the move must be undone.",50
+Feastbringer,"Charismatic. When you Copy or Pivot in order to secure a card, you may influence before or after you secure.
+
+Generous. To declare an ambition, you must give 1 Guild card to your Rival with the least Power.","Carismático. Al copiar o pivotar para asegurar una carta, puedes influir antes o después de asegurarla.
+
+Generoso. Para declarar una ambición, debes darle una carta de Gremio a tu rival con menor Poder.",Leader,Yes,0,N/A,"Q: Do my Influence and Secure actions need to be on the same card?
+A: You can influence and secure different cards.
+Q: Do I have to secure after I influence?
+A: You must perform a legal secure after you influence. (You must have a legal target to secure.) Otherwise the influence must be undone.",51
+Demagogue,"Bold. When you declare an ambition, you may influence any number of cards in the Court once.
+
+Paranoid. You cannot secure Guild cards with only 1 Loyal agent on them. (You can secure Vox cards as normal.) Ignore this if you Ransack the Court.","Audaz. Al declarar una ambición, puedes influir en cualquier número de cartas de la Corte una vez.
+
+Paranoico. No puedes conseguir cartas de Gremio con solo un agente Leal. (Puedes conseguir cartas de Vox con normalidad). Ignora esto si Saqueas la Corte.",Leader,Yes,0,N/A,"Q: How many cards can I influence with Bold?
+A: You may put up to one agent on each card in the Court.",52
